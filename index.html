@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pakistan Weather Report</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 style="text-align:center;">Pakistan Current Weather Report</h2>
+<p style="text-align:center;color:#555;">
+  Auto refresh every 5 minutes |
+  <span id="lastUpdate">Updating…</span>
+</p>
+
+<div class="weather-wrapper">
+  <table class="weather-table">
+    <thead>
+  <tr>
+    <th>Location</th>
+    <th>Temp (°C)</th>
+    <th>Remarks</th>
+    <th>Wind Direction</th>
+    <th>Wind Speed<br>(km/h)</th>
+    <th>Visibility<br>(km)</th>
+  </tr>
+</thead>
+    <tbody id="weatherBody">
+      <!-- Live data comes here -->
+    </tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
